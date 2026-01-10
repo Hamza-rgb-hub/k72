@@ -56,7 +56,7 @@ const Projects = () => {
       <div className="lg:px-4 px-1" ref={containerRef}>
         <div className="pt-[50vh]">
           <h2 className="font-[font2] lg:text-[9.5vw] text-7xl uppercase">
-            Projets
+            Projects
           </h2>
         </div>
 
