@@ -56,7 +56,7 @@ const Agency = () => {
           <img
             ref={imageRef}
             className='w-full h-full object-cover'
-            src="https://k72.ca/uploads/teamMembers/Carl_480x640-480x640.jpg"
+            // src=""
             alt=""
           />
         </div>
@@ -85,9 +85,9 @@ const Agency = () => {
         <AnimateSection />
       </>
 
-      {/* <>
+      <>
         <Team />
-      </> */}
+      </>
 
       <>
       <Last/>

@@ -21,39 +21,76 @@ const Projects = () => {
   const heroRefs = useRef([]);
   const containerRef = useRef(null);
 
-  useLayoutEffect(() => {
-    const ctx = gsap.context(() => {
-      heroRefs.current.forEach((elem, index) => {
-        if (!elem) return;
+  // useLayoutEffect(() => {
+  //   const ctx = gsap.context(() => {
+  //     heroRefs.current.forEach((elem, index) => {
+  //       if (!elem) return;
 
-        gsap.fromTo(
-          elem,
-          { height: 100 },
-          {
-            height: 500,
-            ease: "none",
-            scrollTrigger: {
-              trigger: elem,
-              start: "top 85%", 
-              end: "top 15%",
-              scrub: 1,
+  //       gsap.fromTo(
+  //         elem,
+  //         { height: 100 },
+  //         {
+  //           height: 500,
+  //           ease: "none",
+  //           scrollTrigger: {
+  //             trigger: elem,
+  //             start: "top 85%", 
+  //             end: "top 15%",
+  //             scrub: 1,
              
-              id: `project-${index}`,
-              invalidateOnRefresh: true,
-            },
-          }
-        );
-      });
+  //             id: `project-${index}`,
+  //             invalidateOnRefresh: true,
+  //           },
+  //         }
+  //       );
+  //     });
 
-      ScrollTrigger.refresh();
-    }, containerRef);
+  //     ScrollTrigger.refresh();
+  //   }, containerRef);
 
-    return () => ctx.revert();
-  }, []);
+  //   return () => ctx.revert();
+  // }, []);
 
+useLayoutEffect(() => {
+  if (!heroRefs.current.length) return;
+
+  const triggers = [];
+
+  heroRefs.current.forEach((elem, index) => {
+    if (!elem) return;
+
+    // ensure starting height
+    gsap.set(elem, { height: 100 });
+
+    const tween = gsap.to(elem, {
+      height: 500,
+      ease: "none",
+      scrollTrigger: {
+        trigger: elem,
+        start: "top bottom",  // when top of elem hits bottom of viewport
+        end: "top top",       // when top of elem hits top of viewport
+        scrub: 1,
+        id: `project-${index}`,
+        invalidateOnRefresh: true,
+        markers: true
+      },
+    });
+
+    triggers.push(tween.scrollTrigger);
+  });
+
+  // refresh after all triggers are created
+  ScrollTrigger.refresh();
+
+  return () => {
+    triggers.forEach((trigger) => trigger && trigger.kill());
+  };
+}, []);
+
+  
   return (
     <>
-      <div className="lg:px-4 px-1" ref={containerRef}>
+      <div className="lg:px-4 px-1 min-h-[200vh]" ref={containerRef}>
         <div className="pt-[50vh]">
           <h2 className="font-[font2] lg:text-[9.5vw] text-7xl uppercase">
             Projects
@@ -73,7 +110,7 @@ const Projects = () => {
           ))}
         </div>
       </div>
-      <ProjectFooter />
+      {/* <ProjectFooter /> */}
     </>
   );
 };
