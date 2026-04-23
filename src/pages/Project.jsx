@@ -72,7 +72,7 @@ useLayoutEffect(() => {
         scrub: 1,
         id: `project-${index}`,
         invalidateOnRefresh: true,
-        markers: true
+        // markers: true
       },
     });
 
@@ -110,7 +110,7 @@ useLayoutEffect(() => {
           ))}
         </div>
       </div>
-      {/* <ProjectFooter /> */}
+      <ProjectFooter />
     </>
   );
 };

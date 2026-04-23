@@ -60,7 +60,7 @@ const AnimateSection = () => {
 
         <div className="relative lg:w-[30vw] md:w-[50vw] w-[80vw] h-[100vh] chil rounded-2xl overflow-hidden">
           <img
-            src="../../../public/images/per1.jpg"
+            src="/images/per1.jpg"
             alt=""
             className="w-full h-full object-cover"
           />
@@ -95,7 +95,7 @@ const AnimateSection = () => {
 
         <div className="relative lg:w-[30vw] h-[100vh] md:w-[50vw] w-[80vw] chil rounded-2xl overflow-hidden">
           <img
-            src="../../../public/images/per2.jpg"
+            src="/images/per2.jpg"
             alt=""
             className="w-full h-full object-cover"
           />

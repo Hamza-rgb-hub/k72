@@ -24,7 +24,7 @@ const Last = () => {
         <>
             <div className='parent'>
                 <div className="childs sticky top-0  w-[100%] h-screen text-center flex flex-col rounded-tl-[40px] rounded-tr-[40px] overflow-hidden cursor-pointer">
-                    <img src="../../../public/images/img10.jpg" alt="" className='w-full object-cover scale-0.9 hover:scale-[1.1] transition-transform duration-300' />
+                    <img src="/images/img10.jpg" alt="" className='w-full object-cover scale-0.9 hover:scale-[1.1] transition-transform duration-300' />
                     <a href="/project" className='absolute top-1 left-1/2 -translate-x-1/2  text-2xl pt-1 text-amber-50 uppercase hover:text-[#010100] hover:underline transition-all duration-300'>
                         veiw all projects
                     </a>
@@ -34,7 +34,7 @@ const Last = () => {
 
                 </div>
                 <div className="childs sticky top-0  w-[100%] h-screen text-center flex flex-col rounded-tl-[40px] rounded-tr-[40px] overflow-hidden cursor-pointer">
-                    <img src="../../../public/images/img13.jpg" alt="" className='w-full object-cover scale-0.9 hover:scale-[1.1] transition-transform duration-300' />
+                    <img src="/images/img13.jpg" alt="" className='w-full object-cover scale-0.9 hover:scale-[1.1] transition-transform duration-300' />
                     <a href="/project" className='absolute top-1 left-1/2 -translate-x-1/2  text-2xl pt-1 text-amber-50 uppercase hover:text-[#010100] hover:underline transition-all duration-300'>
                         veiw all projects
                     </a>
@@ -43,7 +43,7 @@ const Last = () => {
                     </a>
                 </div>
                 <div className="childs sticky top-0  w-[100%] h-screen text-center flex flex-col rounded-tl-[40px] rounded-tr-[40px] overflow-hidden cursor-pointer">
-                    <img src="../../../public/images/img16.jpg" alt="" className='w-full object-cover scale-0.9 hover:scale-[1.1] transition-transform duration-300' />
+                    <img src="/images/img16.jpg" alt="" className='w-full object-cover scale-0.9 hover:scale-[1.1] transition-transform duration-300' />
                     <a href="/project" className='absolute top-1 left-1/2 -translate-x-1/2  text-2xl pt-1 text-amber-50 uppercase hover:text-[#010100] hover:underline transition-all duration-300'>
                         veiw all projects
                     </a>
